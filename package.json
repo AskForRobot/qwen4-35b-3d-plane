@@ -1,0 +1,12 @@
+{
+  "name": "qwen4-35b-3d-plane",
+  "version": "1.0.0",
+  "description": "3D airplane shooting game built with Three.js",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": ["game", "3d", "shooter", "threejs", "webgl"],
+  "author": "",
+  "license": "MIT"
+}
